@@ -1,0 +1,8 @@
+{
+  "app": "python3 app.py",
+  "context": {
+    "aws_region": "ca-central-1",
+    "monthly_budget_limit_usd": 5,
+    "budget_alert_email": ""
+  }
+}
