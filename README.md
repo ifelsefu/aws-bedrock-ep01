@@ -125,4 +125,4 @@ chmod +x cleanup.sh
 
 ---
 
-Fait avec passion par **JohnnyZz** — [ifelsefu.io](https://ifelsefu.io) | [YouTube @ifelsefu](https://youtube.com/@ifelsefu)
+Fait avec passion par **Johnny Zi** — [ifelsefu.io](https://ifelsefu.io) | [YouTube @ifelsefu](https://youtube.com/@ifelsefu)
